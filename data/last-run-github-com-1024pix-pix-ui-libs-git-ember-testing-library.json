@@ -1,1 +1,1 @@
-[{"dependency":"@ember/test-helpers","drift":0.06570976816772418,"pulse":0,"releases":1,"major":0,"minor":0,"patch":1,"latest":"5.8.1"},{"dependency":"@testing-library/dom","drift":0,"pulse":0.20808093253112658,"releases":0,"major":0,"minor":0,"patch":0}]
+[{"dependency":"@ember/test-helpers","drift":0.06570976816772418,"pulse":0.002737907006988508,"releases":1,"major":0,"minor":0,"patch":1,"latest":"5.8.1"},{"dependency":"@testing-library/dom","drift":0,"pulse":0.2108188395381151,"releases":0,"major":0,"minor":0,"patch":0}]
